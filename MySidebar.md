@@ -1,4 +1,4 @@
-- [Home](https://github.com/gycxkani/sidebar/wiki)  
+- [Home](https://github.com/gycxkani/demo-site)  
 - 侧边栏1  
 - 侧边栏2  
 - 侧边栏3  
